@@ -35,9 +35,9 @@
 {Libero professionista}{Giugno 2026 -- In corso}
 \resumeItemListStart
   \resumeItem{Tecnologie utilizzate}{Python, API Gemini/Claude (visione), Tesseract, SQLite, Supabase, GitHub Actions, Docker}
-  \item\small{Sviluppato \href{https://github.com/aleemont1/supermarket-scraper}{GDOScraper}, pipeline ETL modulare che estrae e normalizza le promozioni di quattro catene GDO (Coop, Conad, IN's, Dpiù) da REST API e volantini PDF per la startup Foodify.}
+  \item\small{Sviluppato GDOScraper, pipeline ETL modulare che estrae e normalizza le promozioni di quattro catene GDO (Coop, Conad, IN's, Dpiù) da REST API e volantini PDF per la startup Foodify.}
   \item\small{Parsing dei volantini con motori intercambiabili (testo, Tesseract, visione Gemini e Claude); foto prodotto estratte dalle immagini del PDF e abbinate alle offerte con l'algoritmo ungherese.}
-  \item\small{Integrato nell'app Foodify: il pulsante ``Aggiorna offerte'' avvia lo scraping su GitHub Actions tramite una edge function Supabase (solo admin, un'esecuzione per catena); un quality gate scarta le offerte non valide.}
+  \item\small{Aggiunto un quality gate che scarta le offerte che falliscono controlli oggettivi (nome, prezzo, sconto, date di validità) prima del salvataggio su SQLite o Supabase.}
 \resumeItemListEnd
 \resumeSubheading
 {Studente ricercatore}{Cesena, Italia}
