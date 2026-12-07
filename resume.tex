@@ -34,10 +34,10 @@
 {Freelance Software Engineer}{Remote}
 {Self-employed}{June 2026 -- Current}
 \resumeItemListStart
-  \resumeItem{Technologies used}{Python, SQLite, Docker, Multiprocessing, REST APIs}
-  \item\small{Engineered \href{https://github.com/aleemont1/supermarket-scraper}{GDOScraper}, a modular ETL pipeline to extract, normalize, and persist promotional data from Italian supermarket chains for the Italian startup Foodify.}
-  \item\small{Implemented dynamic REST API scraping and advanced visual parsing of geometric PDF flyers, featuring spatial segmentation and bounding-box image cropping.}
-  \item\small{Designed a scalable architecture utilizing the Strategy Pattern and multiprocessing, accompanied by a web dashboard and a TUI for visual data verification.}
+  \resumeItem{Technologies used}{Python, Gemini \& Claude APIs (vision), Tesseract, SQLite, Supabase, GitHub Actions, Docker}
+  \item\small{Engineered \href{https://github.com/aleemont1/supermarket-scraper}{GDOScraper}, a modular ETL pipeline that extracts and normalizes the promotions of four Italian supermarket chains (Coop, Conad, IN's, Dpiù) from REST APIs and PDF flyers for the Italian startup Foodify.}
+  \item\small{Parsed PDF flyers through interchangeable engines (text layer, Tesseract, Gemini and Claude vision), taking product photos from the PDF's embedded images and matching them to offers with a Hungarian assignment.}
+  \item\small{Connected it to the Foodify app: an ``update offers'' button calls a Supabase edge function (admins only, one run per chain) that starts the scrape on GitHub Actions; a quality gate rejects offers that fail objective checks before storage.}
 \resumeItemListEnd
 \resumeSubheading
 {Undergraduate Researcher}{Cesena, Italy}
@@ -53,14 +53,14 @@
   \end{itemize}
 }
 \resumeItemListEnd
-\resumeSubheading{Project Manager}{Forlì, Italy}{Aurora Rocketry Team - Unibo}{April 2024 -- Current}
+\resumeSubheading{Project Manager}{Forlì, Italy}{Aurora Rocketry Team - Unibo}{April 2024 -- December 2025}
 \resumeItemListStart
 \resumeItem{Technologies used} {C++, LoRa\textsuperscript{\textcopyright}, Python}
 \resumeItem{Description}
 {\begin{itemize}
-    \item Leading the development of an ESP32-based flight computer for \href{https://github.com/AuroraRocketryTeam/atlas}{Atlas / Nemesis} (sounding rocket), managing a team of 7 developers.
+    \item Led the ESP32 flight software of the sounding rockets Borealis (2024) and Nemesis (2025), and initially \href{https://github.com/AuroraRocketryTeam/atlas}{Atlas}, managing a team of 7 developers.
     \item Oversaw telemetry system integration with a custom LoRa\textsuperscript{\textcopyright} protocol, ground station interface, and flight algorithms.
-    \item System became the basis of my bachelor thesis, was validated in static tests and simulations, and flew on Nemesis at EuRoC 2025.
+    \item The Borealis flight computer became the basis of my bachelor thesis; the Nemesis one flew at EuRoC 2025.
   \end{itemize}}
 \resumeItemListEnd
 \resumeSubheading{Embedded Software Engineer Intern}{Cesena, Italy}{SPOT. Digital Made Simple}{February 2024 -- May 2024}
@@ -169,8 +169,8 @@
 {Distributed peer-to-peer messaging system engineered with vector clocks, causal ordering, gossip anti-entropy protocols, SQLite replicas, and automated Docker orchestration with Traefik and Let's Encrypt.}
 \resumeSubItem{\href{https://github.com/aleemont1/TheCouncil}{TheCouncil}}
 {Open-source agentic engineering framework providing dialectic tribunal code reviews and architectural constraint lenses (Carmack, Lamport, Muratori, Ousterhout) for AI coding assistants.}
-\resumeSubItem{\href{https://github.com/progetto-oop-22-23/OOP22-HOMER}{HOMER}}
-{Designed modular OOP system architecture and developed real-time energy monitoring and automation algorithms for a Java smart-home platform.}
+\href{https://github.com/hyperion-project/hyperion.ng/pull/2064}{Hyperion (Open Source Contribution)}}
+{C++/Qt Wayland screen grabber for the Hyperion ambient lighting server (xdg-desktop-portal ScreenCast and PipeWire), merged upstream, plus a merged fix for lock-screen events under \texttt{systemd --user}.}
 \resumeSubHeadingListEnd
 
 %--------PUBLICATIONS--------
