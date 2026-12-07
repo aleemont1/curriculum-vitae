@@ -34,10 +34,10 @@
 {Software Engineer freelance}{Da remoto}
 {Libero professionista}{Giugno 2026 -- In corso}
 \resumeItemListStart
-  \resumeItem{Tecnologie utilizzate}{Python, API Gemini e Claude (visione), Tesseract, SQLite, Supabase, GitHub Actions, Docker}
-  \item\small{Sviluppato \href{https://github.com/aleemont1/supermarket-scraper}{GDOScraper}, una pipeline ETL modulare che estrae e normalizza le promozioni di quattro catene GDO italiane (Coop, Conad, IN's, Dpiù) da REST API e volantini PDF per la startup Foodify.}
-  \item\small{Parsing dei volantini PDF con motori intercambiabili (layer di testo, Tesseract, visione Gemini e Claude); foto dei prodotti estratte dalle immagini incorporate nel PDF e abbinate alle offerte con un assegnamento ungherese.}
-  \item\small{Integrato nell'app Foodify: il pulsante ``Aggiorna offerte'' chiama una edge function Supabase (solo admin, una esecuzione per catena) che avvia lo scraping su GitHub Actions; un quality gate scarta prima del salvataggio le offerte che falliscono controlli oggettivi.}
+  \resumeItem{Tecnologie utilizzate}{Python, API Gemini/Claude (visione), Tesseract, SQLite, Supabase, GitHub Actions, Docker}
+  \item\small{Sviluppato \href{https://github.com/aleemont1/supermarket-scraper}{GDOScraper}, pipeline ETL modulare che estrae e normalizza le promozioni di quattro catene GDO (Coop, Conad, IN's, Dpiù) da REST API e volantini PDF per la startup Foodify.}
+  \item\small{Parsing dei volantini con motori intercambiabili (testo, Tesseract, visione Gemini e Claude); foto prodotto estratte dalle immagini del PDF e abbinate alle offerte con l'algoritmo ungherese.}
+  \item\small{Integrato nell'app Foodify: il pulsante ``Aggiorna offerte'' avvia lo scraping su GitHub Actions tramite una edge function Supabase (solo admin, un'esecuzione per catena); un quality gate scarta le offerte non valide.}
 \resumeItemListEnd
 \resumeSubheading
 {Studente ricercatore}{Cesena, Italia}
@@ -58,7 +58,7 @@
 \resumeItem{Tecnologie utilizzate} {C++, LoRa\textsuperscript{\textcopyright}, Python}
 \resumeItem{Descrizione}
 {\begin{itemize}
-    \item Guidato il software di volo ESP32 dei razzi sonda Borealis (2024) e Nemesis (2025), e inizialmente di \href{https://github.com/AuroraRocketryTeam/atlas}{Atlas}, coordinando un team di 7 sviluppatori.
+    \item Guidato il software di volo ESP32 di Borealis (2024), Nemesis (2025) e inizialmente \href{https://github.com/AuroraRocketryTeam/atlas}{Atlas}, coordinando un team di 7 sviluppatori.
     \item Supervisionato l'integrazione della telemetria con un protocollo LoRa\textsuperscript{\textcopyright} personalizzato, la stazione di terra e gli algoritmi di volo.
     \item Il flight computer di Borealis è alla base della mia tesi triennale; quello di Nemesis ha volato a EuRoC 2025.
   \end{itemize}}
